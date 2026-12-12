@@ -10,3 +10,6 @@ Tertarik pada pengembangan aplikasi web berbasis ekosistem terbuka (Python, PHP/
 ## Lingkungan Pengembangan
 - Sistem Operasi: Windows & Linux Mint (VirtualBox)
 - Editor & Version Control: VS Code, Git, GitHub
+
+## Repositori
+- GitHub: https://github.com/SyncZen24/portofolio-opensource
